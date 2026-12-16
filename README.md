@@ -105,3 +105,14 @@ The output follows the challenge's required eight-column CSV structure.
 
 **Repository:** [AI Campaign Agent](https://github.com/sindhura0303/ai-campaign-agent)
 
+## Project Screenshots
+
+### 1. Successful Execution
+![Successful Execution](screenshots/execution.png)
+
+### 2. Campaign Analysis Output
+![Campaign Output](screenshots/output.png)
+
+### 3. Output Validation
+![Output Validation](screenshots/validation.png)
+
